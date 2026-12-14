@@ -22,3 +22,7 @@ python visualizacao_dados_clientes.py
 > `data/patients.csv`, `data/MOD13.csv` e `data/clientes.csv`.
 > Colunas esperadas: `patients.csv` (arrival_date, departure_date, service, name, satisfaction, age), `MOD13.csv` (Categoria, Preco_Normal, Desconto, Marca) e `clientes.csv` (idade, numero_filhos, salario).
 > Observação: `analise_pacientes_semantix.py` usa `display()`, do IPython — rode-o de preferência em Jupyter Notebook ou Google Colab.
+
+## Projeto de portfólio
+
+Projeto de portfólio a partir deste curso: Análise de Perfil de Clientes — https://github.com/RildoDiniz/analise-perfil-clientes
