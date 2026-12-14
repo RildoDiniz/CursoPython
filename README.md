@@ -26,3 +26,4 @@ python visualizacao_dados_clientes.py
 ## Projeto de portfólio
 
 Projeto de portfólio a partir deste curso: Análise de Perfil de Clientes — https://github.com/RildoDiniz/analise-perfil-clientes
+Análise de Pacientes — Semantix — https://github.com/RildoDiniz/analise-pacientes-semantix
