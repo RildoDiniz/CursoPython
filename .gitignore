@@ -1,0 +1,21 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Dados: os CSVs originais não são versionados
+data/*.csv
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Sistema operacional / editores
+.DS_Store
+.vscode/
+.idea/
